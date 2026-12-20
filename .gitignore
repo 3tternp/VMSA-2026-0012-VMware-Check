@@ -1,0 +1,7 @@
+results/
+report/
+findings.csv
+products.csv
+summary.json
+.DS_Store
+__pycache__/
