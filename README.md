@@ -1,0 +1,1 @@
+# VMSA-2026-0012-VMware-Check
